@@ -1,0 +1,64 @@
+[
+  {
+    "q": "What is the past tense of 'go'?",
+    "options": ["went", "goed", "gone", "going"],
+    "answer": "went",
+    "explanation": "Irregular verb"
+  },
+  {
+    "q": "Which is correct: 'He ___ to school'?",
+    "options": ["go", "goes", "going", "went"],
+    "answer": "goes",
+    "explanation": "3rd person singular"
+  },
+  {
+    "q": "What does 'fast' mean?",
+    "options": ["quick", "slow", "tall", "big"],
+    "answer": "quick",
+    "explanation": "Speed"
+  },
+  {
+    "q": "Choose the correct sentence:",
+    "options": ["She don't like coffee.", "She doesn't like coffee.", "She not like coffee.", "She no like coffee."],
+    "answer": "She doesn't like coffee.",
+    "explanation": "Negative form"
+  },
+  {
+    "q": "What is the opposite of 'hot'?",
+    "options": ["cold", "warm", "big", "small"],
+    "answer": "cold",
+    "explanation": "Antonym"
+  },
+  {
+    "q": "What is the plural form of 'child'?",
+    "options": ["childs", "children", "childes", "child"],
+    "answer": "children",
+    "explanation": "Irregular plural form"
+  },
+  {
+    "q": "Choose the correct sentence:",
+    "options": ["I has a book.", "I have a book.", "I having a book.", "I had a book."],
+    "answer": "I have a book.",
+    "explanation": "Correct present tense"
+  },
+  {
+    "q": "What is the opposite of 'happy'?",
+    "options": ["sad", "angry", "tired", "excited"],
+    "answer": "sad",
+    "explanation": "Antonym"
+  },
+  {
+    "q": "Which is correct: 'They ___ playing football now.'",
+    "options": ["is", "are", "am", "be"],
+    "answer": "are",
+    "explanation": "Present continuous for plural subject"
+  },
+  {
+    "q": "What is the past tense of 'eat'?",
+    "options": ["eated", "ate", "eaten", "eat"],
+    "answer": "ate",
+    "explanation": "Irregular verb"
+  }
+
+
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "q": "Who wrote 'Alpomish'?",
+    "options": ["Fazil Yoldosh o'g'li", "Alisher Navoi", "Babur", "Chulpon"],
+    "answer": "Fazil Yoldosh o'g'li",
+    "explanation": "Famous Uzbek epic"
+  },
+  {
+    "q": "What is the capital of Uzbekistan?",
+    "options": ["Tashkent", "Samarkand", "Bukhara", "Andijan"],
+    "answer": "Tashkent",
+    "explanation": "Official capital"
+  },
+  {
+    "q": "Which word is a verb?",
+    "options": ["kitob", "o'qimoq", "o'quvchi", "qalam"],
+    "answer": "o'qimoq",
+    "explanation": "Action word"
+  },
+  {
+    "q": "What does 'rahmat' mean?",
+    "options": ["thank you", "hello", "goodbye", "please"],
+    "answer": "thank you",
+    "explanation": "Gratitude"
+  },
+  {
+    "q": "Who is known as the 'Father of Uzbek Literature'?",
+    "options": ["Alisher Navoi", "Abdulla Qodiriy", "Hamza", "Oybek"],
+    "answer": "Alisher Navoi",
+    "explanation": "Great poet and thinker"
+  },
+  {
+    "q": "Who wrote 'Xamsa'?",
+    "options": ["Alisher Navoi", "Abdulla Qodiriy", "Choʻlpon", "Zulfiy"],
+    "answer": "Alisher Navoi",
+    "explanation": "Alisher Navoi is a prominent Uzbek writer"
+  },
+  {
+    "q": "What is the capital of Karakalpakstan?",
+    "options": ["Nukus", "Tashkent", "Bukhara", "Khiva"],
+    "answer": "Nukus",
+    "explanation": "Nukus is the capital city of Karakalpakstan"
+  },
+  {
+    "q": "Which word is a noun?",
+    "options": ["yashamoq", "kitob", "yurmoq", "o'qimoq"],
+    "answer": "kitob",
+    "explanation": "Noun = object or thing"
+  },
+  {
+    "q": "What does 'assalomu alaykum' mean?",
+    "options": ["hello", "goodbye", "thank you", "please"],
+    "answer": "hello",
+    "explanation": "Greeting in Uzbek"
+  },
+  {
+    "q": "Who wrote the novel 'Oʻtgan Kunlar'?",
+    "options": ["Abdulla Qodiriy", "Alisher Navoi", "Hamza", "Oybek"],
+    "answer": "Abdulla Qodiriy",
+    "explanation": "Famous Uzbek novel writer"
+  }
+
+]

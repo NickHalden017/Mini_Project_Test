@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="container">
+  <h2>Welcome, <strong>{{ username }}</strong>!</h2>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <i class="fas fa-clipboard-list"></i>
+      <h3>{{ stats.total_tests }}</h3>
+      <p>Total tests</p>
+    </div>
+    <div class="stat-card">
+      <i class="fas fa-chart-line"></i>
+      <h3>{{ stats.avg_score }}%</h3>
+      <p>Average score</p>
+    </div>
+    <div class="stat-card">
+      <i class="fas fa-trophy"></i>
+      <h3>{{ stats.best_score }}%</h3>
+      <p>Best score</p>
+    </div>
+  </div>
+
+  <div class="chart-container">
+    <canvas id="progressChart"></canvas>
+  </div>
+
+  <div style="text-align: center; margin: 30px 0;">
+    <a href="{{ url_for('subjects') }}" class="submit-btn">Read more</a>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  new Chart(document.getElementById('progressChart'), {
+    type: 'line',
+    data: {
+      labels: {{ dates|safe }},
+      datasets: [{
+        label: 'Result (%)',
+        data: {{ scores|safe }},
+        borderColor: '#764ba2',
+        backgroundColor: 'rgba(118, 75, 162, 0.1)',
+        tension: 0.4
+      }]
+    },
+    options: { responsive: true, scales: { y: { min: 0, max: 100 } } }
+  });
+</script>
+{% endblock %}

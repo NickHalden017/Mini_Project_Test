@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Result - {{ subject }}</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 40px;
+      background: #f9f9fb;
+      color: #333;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background: #764ba2;
+      color: white;
+      border-radius: 12px 12px 0 0;
+      margin: -40px -40px 30px -40px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    h1 { margin: 0; font-size: 2rem; }
+    h2 { color: #764ba2; border-bottom: 2px solid #eee; padding-bottom: 8px; }
+    .score {
+      font-size: 3rem;
+      font-weight: bold;
+      text-align: center;
+      color: #28a745;
+      margin: 20px 0;
+    }
+    .info { margin: 15px 0; font-size: 1.1rem; }
+    .info strong { color: #764ba2; }
+    .ai-feedback {
+      background: #e6f7ff;
+      padding: 18px;
+      border-left: 5px solid #1890ff;
+      border-radius: 8px;
+      margin: 20px 0;
+      font-style: italic;
+    }
+    .plan {
+      background: #fff8e1;
+      padding: 18px;
+      border-left: 5px solid #ffc107;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+    .question {
+      background: #f8f9fa;
+      padding: 16px;
+      margin: 12px 0;
+      border-radius: 10px;
+      border-left: 4px solid #ddd;
+    }
+    .correct { color: #28a745; font-weight: bold; }
+    .wrong { color: #dc3545; font-weight: bold; }
+    .explanation {
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: 8px;
+      font-style: italic;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #888;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>TestPrep 2026</h1>
+    <p>National Exam Preparation Platform</p>
+  </div>
+
+  <div class="container">
+    <div style="text-align: center;">
+      <div class="score">{{ correct }} / {{ total }}</div>
+      <p style="font-size: 1.3rem; color: #666;">
+        <strong>Subject:</strong> {{ subject }} | 
+        <strong>User:</strong> {{ username }}
+      </p>
+    </div>
+
+    {% if ai_feedback and ai_feedback != "AI service is temporarily unavailable." %}
+    <div class="ai-feedback">
+      <h2>AI Analysis</h2>
+      <p>{{ ai_feedback }}</p>
+    </div>
+    {% endif %}
+
+    <div class="plan">
+      <h2>Plan</h2>
+      <p>{{ plan }}</p>
+    </div>
+
+    <h2>Detailed Analysis</h2>
+    {% for d in details %}
+    <div class="question" style="border-left-color: {% if d.is_correct %}#28a745{% else %}#dc3545{% endif %};">
+      <p><strong>Question:</strong> {{ d.question }}</p>
+      <p><strong>Your answer:</strong>
+        <span class="{% if d.is_correct %}correct{% else %}wrong{% endif %}">
+          {{ d.user or 'No response' }}
+        </span>
+      </p>
+      <p><strong>correct answer:</strong> <span class="correct">{{ d.correct }}</span></p>
+      <p class="explanation">{{ d.explanation }}</p>
+    </div>
+    {% endfor %}
+
+    <div class="footer">
+      <p>© 2026 TestPrep 2026 | All rights reserved</p>
+      <p>Created: {{ strftime("%d.%m.%Y %H:%M") }}</p>
+    </div>
+  </div>
+</body>
+</html>

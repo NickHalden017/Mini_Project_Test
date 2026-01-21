@@ -1,0 +1,63 @@
+[
+  {
+    "q": "What is the formula for velocity?",
+    "options": ["v = s/t", "v = t/s", "v = s × t", "v = s²"],
+    "answer": "v = s/t",
+    "explanation": "Velocity = distance / time"
+  },
+  {
+    "q": "What is the unit of force?",
+    "options": ["Newton", "Joule", "Watt", "Pascal"],
+    "answer": "Newton",
+    "explanation": "F = ma, unit is kg·m/s² = N"
+  },
+  {
+    "q": "What does Ohm's Law state?",
+    "options": ["V = IR", "P = VI", "I = V/R", "R = VI"],
+    "answer": "V = IR",
+    "explanation": "Voltage = Current × Resistance"
+  },
+  {
+    "q": "What is the acceleration due to gravity on Earth?",
+    "options": ["9.8 m/s²", "10 m/s²", "8.9 m/s²", "12 m/s²"],
+    "answer": "9.8 m/s²",
+    "explanation": "Standard value"
+  },
+  {
+    "q": "What is kinetic energy?",
+    "options": ["½mv²", "mgh", "mv", "ma"],
+    "answer": "½mv²",
+    "explanation": "KE = ½ × mass × velocity²"
+  },
+  {
+    "q": "What is the formula for work?",
+    "options": ["W = F × d", "W = m × a", "W = P × t", "W = F / d"],
+    "answer": "W = F × d",
+    "explanation": "Work = Force × Displacement"
+  },
+  {
+    "q": "What is the unit of energy?",
+    "options": ["Joule", "Newton", "Watt", "Pascal"],
+    "answer": "Joule",
+    "explanation": "Energy is measured in Joules (J)"
+  },
+  {
+    "q": "What is the formula for power?",
+    "options": ["P = W / t", "P = F × d", "P = m × a", "P = V × I²"],
+    "answer": "P = W / t",
+    "explanation": "Power = Work / Time"
+  },
+  {
+    "q": "Which law explains action and reaction?",
+    "options": ["Newton's 3rd Law", "Newton's 1st Law", "Ohm's Law", "Hooke's Law"],
+    "answer": "Newton's 3rd Law",
+    "explanation": "For every action, there is an equal and opposite reaction"
+  },
+  {
+    "q": "What is the formula for momentum?",
+    "options": ["p = m × v", "p = F × t", "p = m × a", "p = ½mv²"],
+    "answer": "p = m × v",
+    "explanation": "Momentum = mass × velocity"
+  }
+
+]

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Subjects</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <div style="position: absolute; top: 20px; right: 20px;">
+      <span style="color: white;">{{ username }}</span>
+      <a href="{{ url_for('logout') }}" style="color: #fff; margin-left: 10px; text-decoration: underline;">Exit</a>
+    </div>
+
+    <header>
+      <h1>Choose Subjects</h1>
+      <p>Welcome, <strong>{{ username }}</strong>!</p>
+    </header>
+
+    <div class="card-grid">
+      <a href="{{ url_for('quiz_ready', subject='all') }}" class="card">
+        <i class="fas fa-random icon"></i>
+        <h3>Mixed Test</h3>
+        <p>5 random questions</p>
+      </a>
+
+      <a href="{{ url_for('quiz_ready', subject='math') }}" class="card">
+        <i class="fas fa-calculator icon"></i>
+        <h3>Mathematics</h3>
+        <p>Don’t fear it — explore it.</p>
+      </a>
+
+      <a href="{{ url_for('quiz_ready', subject='physics') }}" class="card">
+        <i class="fas fa-atom icon"></i>
+        <h3>Physics</h3>
+        <p>Physics isn’t just about formulas</p>
+      </a>
+
+      <a href="{{ url_for('quiz_ready', subject='english') }}" class="card">
+        <i class="fas fa-language icon"></i>
+        <h3>English</h3>
+        <p>Learn English for yourself.</p>
+      </a>
+
+      <a href="{{ url_for('quiz_ready', subject='uzbek') }}" class="card">
+        <i class="fas fa-book-open icon"></i>
+        <h3>Uzbek</h3>
+        <p>Learn Uzbek Language</p>
+      </a>
+
+      <a href="{{ url_for('ai_quiz') }}" class="card">
+        <i class="fas fa-robot icon"></i>
+        <h3>AI Test</h3>
+        <p>Create test with AI</p>
+     </a>
+    </div>
+  </div>
+</body>
+</html>

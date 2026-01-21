@@ -1,0 +1,52 @@
+[
+  {
+    "q": "What is 2 + 2 × 2?",
+    "options": ["6", "8", "4", "0"],
+    "answer": "6",
+    "explanation": "PEMDAS: 2 + (2 × 2) = 6"
+  },
+  {
+    "q": "Solve: x² = 16",
+    "options": ["x = 4", "x = -4", "x = ±4", "x = 8"],
+    "answer": "x = ±4",
+    "explanation": "Square root of 16 is both +4 and -4"
+  },
+  {
+    "q": "What is the area of a circle with radius 3?",
+    "options": ["9π", "6π", "18π", "3π"],
+    "answer": "9π",
+    "explanation": "A = πr² = π×3² = 9π"
+  },
+  {
+    "q": "What is 5 × (3 + 2)?",
+    "options": ["25", "15", "10", "20"],
+    "answer": "25",
+    "explanation": "PEMDAS: 5 × (3 + 2) = 5 × 5 = 25"
+  },
+  {
+    "q": "Solve: 3x - 7 = 11",
+    "options": ["x = 6", "x = 18", "x = -6", "x = 4"],
+    "answer": "x = 6",
+    "explanation": "3x - 7 = 11 → 3x = 18 → x = 6"
+  },
+  {
+    "q": "What is the perimeter of a rectangle with length 5 and width 3?",
+    "options": ["15", "16", "8", "10"],
+    "answer": "16",
+    "explanation": "Perimeter P = 2(l + w) = 2(5 + 3) = 16"
+  },
+  {
+    "q": "Simplify: 12 ÷ 4 × 3",
+    "options": ["9", "1", "36", "12"],
+    "answer": "9",
+    "explanation": "PEMDAS: (12 ÷ 4) × 3 = 3 × 3 = 9"
+  },
+  {
+    "q": "What is the volume of a cube with side 2?",
+    "options": ["6", "8", "4", "12"],
+    "answer": "8",
+    "explanation": "Volume V = side³ = 2³ = 8"
+  }
+
+
+]

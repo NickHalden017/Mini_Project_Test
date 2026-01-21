@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+{% block title %}Natija - {{ correct }}/{{ total }}{% endblock %}
+
+{% block content %}
+<div class="container result-container">
+  <!-- BACK TO SUBJECTS -->
+  <a href="{{ url_for('subjects') }}" class="back-btn">
+    <i class="fas fa-arrow-left"></i> Back to Subjects
+  </a>
+
+  <div class="action-buttons">
+  <a href="{{ url_for('export_pdf') }}" class="submit-btn">
+    <i class="fas fa-file-pdf"></i> PDF download
+  </a>
+</div>
+
+  <!-- SCORE CIRCLE -->
+  <div class="score-circle">
+    <div class="score">{{ correct }}<span>/{{ total }}</span></div>
+    <div class="percentage">{{ (correct/total*100)|round(0) }}%</div>
+    <p><i class="fas fa-chart-line"></i>Correct answes</p>
+  </div>
+
+  <!-- STUDY PLAN -->
+  <div class="plan-card">
+    <h3><i class="fas fa-lightbulb"></i> Study Plan</h3>
+    <p>{{ plan }}</p>
+  </div>
+
+  <!-- AI FEEDBACK -->
+  {% if ai_feedback and ai_feedback != "AI AI service is temporarily unavailable." %}
+  <div class="ai-feedback-card">
+    <h3><i class="fas fa-robot"></i> AI Analysis</h3>
+    <p>{{ ai_feedback }}</p>
+  </div>
+  {% endif %}
+
+  <!-- DETAILED REVIEW -->
+  <div class="review-section">
+    <h3><i class="fas fa-list-check"></i> Detailed Analysis</h3>
+    {% for d in details %}
+    <div class="answer-card {{ 'correct' if d.is_correct else 'wrong' }}">
+      <p class="question"><strong>Question:</strong> {{ d.question }}</p>
+      <p><strong>Your Answers:</strong>
+        <span class="{{ 'correct' if d.is_correct else 'wrong' }}">
+          {{ d.user or 'No response' }}
+        </span>
+      </p>
+      <p><strong>Correct answer:</strong> <span class="correct">{{ d.correct }}</span></p>
+      <p class="explanation">
+        <em><i class="fas fa-info-circle"></i> {{ d.explanation }}</em>
+      </p>
+    </div>
+    {% endfor %}
+  </div>
+
+  <!-- RETRY BUTTON -->
+  <div class="action-buttons">
+    <a href="{{ url_for('quiz_ready', subject=subject|lower) }}" class="retry-btn">
+      <i class="fas fa-redo"></i> Try again.
+    </a>
+    <a href="{{ url_for('subjects') }}" class="submit-btn">
+      <i class="fas fa-list"></i> Another Subject
+    </a>
+  </div>
+</div>
+{% endblock %}

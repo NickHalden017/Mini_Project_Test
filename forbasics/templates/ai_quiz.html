@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block title %}AI Quiz{% endblock %}
+{% block content %}
+<div class="container">
+  <a href="{{ url_for('subjects') }}" class="back-btn">Back to subjects</a>
+  <h2>Create test with AI</h2>
+  <form method="POST" class="ai-form">
+    <div class="form-group">
+      <label>Subject</label>
+      <select name="subject" required>
+        <option value="math">Mathematics</option>
+        <option value="physics">Physics</option>
+        <option value="english">English</option>
+        <option value="uzbek">Uzbek</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Number of tests</label>
+      <input type="number" name="count" min="1" max="20" value="5" required>
+    </div>
+    <div class="form-group">
+      <label>Difficulty</label>
+      <select name="difficulty" required>
+        <option>Simple</option>
+        <option>Average</option>
+        <option>Hard</option>
+      </select>
+    </div>
+    <button type="submit" class="submit-btn">Create</button>
+  </form>
+</div>
+{% endblock %}
